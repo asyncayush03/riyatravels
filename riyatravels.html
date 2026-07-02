@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=check" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <style>
+        html,
+body {
+    margin: 0;
+    padding: 0;
+}
+        .tick {
+    position: relative;
+    padding-left: 22px;
+}
+
+.tick::before {
+    content: "check";
+    font-family: "Material Symbols Rounded";
+    font-size: 20px;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 24;
+    color: #54CB87;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.cross {
+    position: relative;
+    padding-left: 22px;
+}
+
+.cross::before {
+    content: "close"; /* or "cancel" */
+    font-family: "Material Symbols Rounded";
+    font-size: 20px;
+    color: red;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 24;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+        .footer img {
+            height: 100px;
+            width: 200px;
+            display: block;
+        }
+
+        img {
+            overflow-clip-margin: content-box;
+            /* overflow: clip; */
+        }
+
+        *{
+            font-size: 16px;
+            font-family: 'Inter', Arial, sans-serif;
+            color: black;
+        }
+
+        li{
+            margin-bottom: 5px;
+            margin-top: 5px;
+
+        }
+
+        .content {
+            padding: 40px 60px
+        }
+
+        .subheadings {
+            margin-top: 24px;
+            margin-bottom: -5px;
+            font-size: 20px;
+        }
+
+
+        .highlight {
+            background-color: #00FFFF;
+            /* Light blue */
+            padding: 2px 4px;
+            border-radius: 3px;
+            /* Optional */
+        }
+
+        ol {
+            counter-reset: item;
+        }
+
+        ol>li {
+            display: block;
+        }
+
+        ol>li:before {
+            content: counters(item, ".") ". ";
+            counter-increment: item;
+            font-weight: bold;
+        }
+
+        .cross-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.cross-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 8px;
+}
+
+.cross-list li::before {
+    content: "close";
+    font-family: "Material Symbols Rounded";
+    font-size: 20px;
+    color:red;
+
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+
+        .tick-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.tick-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 8px;
+}
+
+.tick-list li::before {
+    content: "check";
+    font-family: "Material Symbols Rounded";
+    font-size: 20px;
+    color:#0CA134;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 500,
+        'GRAD' 0,
+        'opsz' 24;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+        .hero img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="hero">
+        <img src="https://neoinsurance-backend-uploads-stage.s3.ap-south-1.amazonaws.com/neo_documents/logo/user_jRinwMntGL/Group+24.png"
+            alt="Plane">
+    </div>
+    <div class="content">
+        <h1 style="font-size: 28px; margin-bottom: 20px; text-align: left;">Cancel For Any Reason (International Flights)</h1>
+
+        <p><b>&#128256; Change of plans? &#129335;&#127995;&#8205;&#9792;&#65039; Just don't feel like going? &#128526;
+                No
+                Problem.</b></p>
+
+        <p>Book with confidence using RiyaTravel's <strong>Cancel For Any Reason (CFAR)</strong>. If you cancel, Riya
+            Travels covers the airline cancellation fee. You receive up to 100% refund, excluding standard
+            non-refundable
+            service fees. (We refund what the airline keeps; standard platform fees remain as they cover the booking
+            services provided).</p>
+
+
+        <h2 style="text-align: left; font-size:20px;  margin-top: 24px; margin-bottom: 24px;">Quick Guide</h2>
+
+        <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th> What's Covered</th>
+                    <th> What's Not Covered</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td style="text-align: center;"><strong>Reason</strong></td>
+
+                    <td>
+                        <ul class="tick-list">
+                            <li> Cancel for any personal reason*. No questions asked. Zero documentation.</li>
+                        </ul>
+
+                    </td>
+
+                    <td>
+                        <ul style="margin: 0;" class="cross-list">
+                            <li>If the airline cancels or reschedules your flight (in most cases, the airline will
+                                provide a full refund**).</li>
+                            <li>In case you (customer) reschedule.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td  style="text-align: center;"><strong>Timing</strong></td>
+                    <td>
+                        <ul class="tick-list">
+                            <li>Cancel at least <b><span>72</span> hours before</b> departure.</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <ul class="cross-list">
+                            <li>No-Shows</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;"><strong>Refund Amount</strong></td>
+                    <td>
+                        <ul class="tick-list">
+                            <li>Up to 100% of the Airline's Cancellation Fee, capped up to &#8377;50,000 per PAX</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <ul class="cross-list">
+                            <li>CFAR Fees</li>
+                            <li>Agents Convenience Fee, Handling Fees &amp; Taxes or any other add-on</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;"><strong>Booking Type</strong></td>
+                    <td>
+                        <ul class="tick-list">
+                            <li>Entire booking cancellation, Partial booking Cancellation</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <ul class="cross-list">
+                            <li>Partial cancellation for same PNR round trip</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;"><strong>Method</strong></td>
+                    <td>
+                        <ul class="tick-list">
+                            <li>Flight Cancellations done via RiyaTravels</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <ul class="cross-list">
+                            <li>Cancellations done directly via the Airline</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;"><strong>Multiple Pax</strong></td>
+                    <td>
+                        <ul class="tick-list">
+                            <li>Individual protection for every passenger.</li>
+                        </ul>
+                    </td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;"><strong>What else isn't covered?</strong></td>
+                    <td>-</td>
+
+                    <td>
+                        <ul class="cross-list">
+                            <li>Add-ons like meals, seats (usually refunded as per standard airline rules), or insurance
+                                fees.</li>
+                            <li>Circumstances outside our control or unexpected events.</li>
+                        </ul>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+        <div style="margin-bottom: 24px;">
+            <p>* Cancellations must follow the terms and conditions in this document.<br>
+                ** As per the Service Provider's (Airline) policy and rules of governing authorities
+            </p>
+        </div>
+        <h4 style="margin-left:4px; margin-bottom:4px; font-size: 20px; margin-bottom: 24px;">Sample Transaction</h4>
+
+        <table style="text-align: center;" border="1" cellpadding="8" cellspacing="0" width=100% style="margin-bottom:30px;">
+            <thead>
+                <tr>
+                    <th style="font-weight: normal"><strong>Airline Penalty</strong></th>
+                    <th style="font-weight: normal"><strong>Customer Gets</strong></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;80% of the Flight Fare</td>
+                    <td>100% Refund of Flight Fare</td>
+                </tr>
+                <tr>
+                    <td>&gt;=80% of the Flight Fare</td>
+                    <td>80% Refund of Flight Fare</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+        <table border="1" cellpadding="8" cellspacing="0" width=100% style="text-align: center;">
+
+
+            <colgroup>
+                <col style="width:50%;">
+                <col style="width:20%;">
+                <col style="width:17.5%;">
+                <col style="width:25%;">
+            </colgroup>
+
+            <tr>
+                <th colspan="2">At the time of booking</th>
+                <th>Airline Refund</th>
+                <th>Partner Refund</th>
+            </tr>
+
+            <tr>
+                <td>Ticket Cost</td>
+                <td>₹ 10,000</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <tr>
+                <td>
+                    Airline's Cancellation Penalty (before 7 days of departure)
+                </td>
+                <td>₹ 6,000</td>
+                <td>₹ 4,000</td>
+                <td>₹ 6,000</td>
+            </tr>
+
+            <tr>
+                <td>
+                    Airline's Cancellation Penalty (within 5 days to 72 hours before departure)
+                </td>
+                <td>₹ 9,000</td>
+                <td>₹ 1,000</td>
+                <td>₹ 7,000</td>
+            </tr>
+        </table>
+        <div style="margin-bottom:0px">
+            <p>* Any Convenience Fees (Handling Fees), RiyaTravel Management Fees, CFAR Fee and taxes are
+                non-refundable.
+            </p>
+        </div>
+
+        <h2 style="font-size: 24px; text-align: left; margin-bottom: 24px; margin-top: 24px;">Detailed Terms</h2>
+        <ol>
+            <li class="subheadings" ><strong style="font-size: 20px;">
+                    Our Agreement With You
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>What is CFAR?</strong> These Terms ("CFAR Terms") govern the optional "Cancel For Any
+                        Reason" ("CFAR") benefit offered by RiyaTravels effective from 1st June 2026. CFAR is a
+                        specialised
+                        benefit powered by NEO Technology &amp; Innovation Private Limited ("NTIPL"). It allows you to
+                        receive a refund for the Service Provider's cancellation penalty when you voluntarily cancel
+                        your
+                        booking, subject to the eligibility conditions stated in these Terms.
+                    </li>
+
+                    <li><strong>Your Acceptance:</strong> By choosing and paying for CFAR at the time of booking, You
+                        ("Customer", "Passenger", "your") agree to these specific terms in addition to our standard <a
+                            href="https://aertrip.com/v2/legal/terms" style="color: blue;">Terms of Service</a> and
+                        <a href="https://aertrip.com/v2/legal/privacy" style="color: blue;">Privacy Policy.</a>
+                    </li>
+                </ol>
+            </li>
+
+
+
+            <li class="subheadings"><strong style="font-size: 20px;" class="">
+                    Definition
+                </strong>
+
+                <ol style="margin-top: 10px;">
+                    <li><strong>RiyaTravels Platforms:</strong> Riyatravels's website(s), mobile application(s), APIs,
+                        B2B
+                        portals, call center channels, affiliate channels, and other authorized booking interfaces
+                        operated by
+                        Riya Travels.</li>
+                    <li><strong>Booking:</strong> A confirmed travel reservation made on RiyaTravels Platforms for which
+                        CFAR
+                        was purchased.</li>
+                    <li><strong>CFAR Fee:</strong> The non-refundable fee paid to opt for CFAR. It remains
+                        non-refundable under
+                        any circumstances, regardless of whether you use the benefit or if the airline cancels your
+                        flight or
+                        you/airline reschedules your flight.</li>
+                    <li><strong>No Show:</strong> Failure to use a booking or cancelling within 72 hours of departure,
+                        including
+                        when tickets become non-refundable.</li>
+                    <li><strong>Scheduled Departure Time:</strong> The scheduled departure time of your first flight or
+                        the
+                        start of your service.</li>
+                    <li><strong>Service Provider:</strong> The airline, hotel, or operator providing your travel
+                        service.</li>
+                    <li><strong>Service Provider Cancellation Cost:</strong> The net cancellation cost/penalty
+                        calculated,
+                        charged and retained by the Service Provider after processing your refund, based on the Service
+                        Provider's terms and records.</li>
+                </ol>
+            </li>
+
+            <li class="subheadings"><strong style="font-size: 20px;" class="">
+                    How To Purchase
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>While Booking:</strong> You/Customer must purchase CFAR at the time of booking by paying
+                        the
+                        CFAR Fees. It cannot be added later and is non-transferable and non-modifiable.
+                    </li>
+
+                    <li><strong>Multi-sector booking:</strong> For round-trip, multi-city, or multi-component bookings,
+                        separate CFAR fees per leg may be combined into a single fee. CFAR must be purchased for all
+                        legs
+                        together, though separate CFAR bookings may be created so each leg's benefit can be used
+                        independently.
+                    </li>
+
+                    <li><strong>Availability of CFAR:</strong> CFAR is available on select bookings at RiyaTravels's
+                        discretion. RiyaTravels may modify or withdraw CFAR at its discretion. However, such changes
+                        will
+                        not affect already purchased CFAR.
+                    </li>
+
+                    <li><strong>One-Time Use:</strong> CFAR can be used only for one cancellation per passenger, per
+                        booking.
+                    </li>
+                </ol>
+            </li>
+
+            <li class="subheadings"><strong style="font-size: 20px;" class="">
+                    Eligibility: When You Are Secured
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>Cancel with RiyaTravel:</strong> You must initiate the cancellation through RiyaTravel's
+                        Platforms and not directly with the Service Provider.</li>
+                    <li><strong>72-Hour Rule:</strong> Cancellations must be made at least 72 hours before your
+                        Scheduled
+                        Departure Time. CFAR will not apply if travel has commenced or the booking is marked "No Show".
+                        RiyaTravel's system timestamp and Service Provider schedule shall be final for determining
+                        eligibility.
+                    </li>
+                    <li><strong>Cancellations Only:</strong> CFAR applies only to cancellations. If you choose to change
+                        your
+                        travel dates instead, the CFAR benefit will no longer apply to that booking.</li>
+                </ol>
+            </li>
+
+            <li class="subheadings"><strong style="font-size: 20px;" class="">
+                    Your Refund: What is (And isn't) Reimbursed
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>100% Penalty Refund:</strong>
+                        RiyaTravel refunds up to 100% of the cancellation penalty (the "Service Provider Cancellation
+                        Cost")
+                        charged by the airline, subject to a maximum refund amount of INR
+                        50,000.
+                    </li>
+
+
+
+                    <li><strong>Exclusions:</strong> We do not refund:
+                        <ol style="margin: 6px 0 0 20px; padding-left: 20px;">
+                            <li>CFAR Fees</li>
+                            <li>Handling (Convenience) Fees, Management Fees and applicable taxes</li>
+                            <li>Separate add-ons like extra baggage, meals, or seat selections (usually handled by the
+                                standard
+                                airline rules)</li>
+                            <li>Fare portions that are refundable by the airline</li>
+                        </ol>
+                    </li>
+
+                    <li><strong>Service Provider Disruptions:</strong> CFAR does not apply if the airline cancels or
+                        reschedules. In such cases, you are typically eligible for a full refund, waiver, credit shell,
+                        travel voucher or other benefits directly from the Service Provider as per their applicable
+                        terms
+                        and fare rules. If the Service Provider is unable to deliver or complete a service due to
+                        external
+                        factors beyond its control, and no refund is payable under the Service Provider's own Terms and
+                        Conditions, no CFAR refund shall be payable (e.g., weather-related cancellations of a
+                        show/concert).
+                    </li>
+
+                    <li><strong>Other Terms:</strong> Under no circumstances shall the refund exceed the actual Service
+                        Provider Cancellation Cost. RiyaTravels shall not be responsible if the Service Provider fails
+                        to
+                        process refunds due to insolvency, suspension of operations, or regulatory restriction.
+                    </li>
+                </ol>
+            </li>
+
+
+            <li class="subheadings" style="margin-bottom: -5px"><strong style="font-size: 20px; " class="">
+                    Exclusions
+                </strong>
+
+                <p style=" margin-left:15px; margin-top: 10px;">While this benefit is designed for personal plan changes,
+                    it does not cover large-scale disruptions,
+                    including:</p>
+                <ol style="">
+                    <li>Act of war, war-like situations or nuclear events</li>
+                    <li>Terrorism or civil unrest</li>
+                    <li>Pandemic, epidemic, or government-declared health emergencies (including COVID-19-like
+                        situations)</li>
+                    <li>Government restrictions (lockdowns, travel bans, etc.)</li>
+                    <li>Technical or weather-related failures</li>
+                </ol>
+
+                <p style=" margin-left:15px">However, it is important to note that such special situations would usually
+                    be covered by the Service
+                    Provider (Airline) as per their fare rule policy.</p>
+            </li>
+
+            <li class="subheadings"><strong style="font-size: 20px;" class="">
+                    Cancelling Your Trip
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>Full Journey Requirement:</strong> CFAR requires full booking cancellation. Partial
+                        cancellations (e.g., one hotel night or one flight segment) are not covered.
+                    </li>
+
+                    <li><strong>Separate Journeys:</strong> If your round-trip consists of two separate Booking IDs you
+                        can
+                        cancel one "Journey" independently without affecting the CFAR benefit on the other.
+                    </li>
+
+                    <li><strong>Multiple Passengers:</strong> For multi-passenger bookings, each person is covered
+                        individually. One person can cancel even if others continue with their travel. Other Passengers
+                        may
+                        cancel later separately. CFAR Refunds will be calculated individually for each cancelled
+                        passenger.</p>
+                    </li>
+                </ol>
+            </li>
+
+            <li class="subheadings" ><strong style="font-size: 20px;" class="">
+                    The Refund Process
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>Your Refund Timeline:</strong> Refunds, including the CFAR benefit, are typically
+                        processed
+                        within 7 business days after airline confirmation, subject to bank, payment gateway and provider
+                        processing times.
+                    </li>
+                </ol>
+            </li>
+
+            <li class="subheadings"><strong style="font-size: 20px;" class="">
+                    General Terms
+                </strong>
+                <ol style="margin-top: 10px;">
+                    <li><strong>Verification:</strong> RiyaTravels &amp; NTIPL use system logs and airline records as
+                        the final
+                        word on cancellation timestamps and penalty amounts.</li>
+                    <li><strong>Governing Law:</strong> These terms are governed by the laws of India and are subject to
+                        the
+                        exclusive jurisdiction of the courts of Mumbai.</li>
+                    <li><strong>Limited Liability:</strong> CFAR does not indemnify loss, but refunds Service
+                        Provider-imposed
+                        penalties only. RiyaTravel's liability is strictly limited to the Service Provider Cancellation
+                        Cost
+                        refund. RiyaTravel and NTIPL shall not be liable for indirect, punitive, consequential,
+                        incidental, or
+                        special damages.</li>
+                    <li><strong>Fair Use:</strong> RiyaTravel reserves the right to deny CFAR benefits in cases of
+                        suspected
+                        fraud, misuse, abnormal booking patterns, criminal activities, payment disputes or reversals,
+                        chargebacks or misrepresentation.</li>
+                    <li><strong>Other Offers:</strong>
+                        CFAR cannot be combined with other promotional benefits unless
+                        expressly
+                        permitted.</li>
+                    <li><strong>Severability:</strong> If any provision of these Terms is held invalid, the remaining
+                        provisions
+                        shall remain enforceable.</li>
+                    <li><strong>Non-Waiver Clause:</strong> Failure to enforce any provision shall not constitute a
+                        waiver of
+                        rights.</li>
+                </ol>
+            </li>
+
+        </ol>
+
+        <hr style="margin-top: 36px; margin-bottom: 36px;">
+        <h2 style="font-size: 24px; text-align: left;  margin-bottom: 24px; text-align: center;">CFAR – Terms &amp; Conditions for Agents</h2>
+        <ol>
+
+            <li style="margin-top: 20px;" class="subheadings"><strong style=" font-size: 20px; ">
+                    What Do You Get?
+                </strong>
+
+                <p style="">When booking a flight ticket, the Agent can opt-in for the CFAR product by
+                    paying an additional fee.</p>
+
+                <span>If the Agent has opted for CFAR:</span>
+                <br>
+                <p class="tick - "> They will receive a <b>refund of the airfare amount paid</b> in case of cancellation — subject
+                to the
+                terms below.</p> 
+                <p class="cross"> However,<b>the following will NOT be refundable</b>:
+                </p> <ul style="list-style-type: disc;">
+                    <li>The <b>Handling (Convenience) Fee</b> charged at the time of flight booking</li>
+                    <li>The <b>CFAR product fee</b> charged by RiyaTravel — this is non-refundable in all circumstances
+                    </li>
+                </ul>
+            </li>
+
+            <li style="margin-top: 20px;" class="subheadings"><strong style="margin-bottom:-15px; font-size: 20px;">
+                    How Do You Get It?
+                </strong>
+                <p style="">To avail of the CFAR benefit:</p>
+                <ol>
+                    <li><strong>Select the "CFAR" option</strong> during the booking process and pay the applicable fee
+                        per
+                        passenger.</li>
+                    <li>The system will automatically apply the CFAR benefit at the time of cancellation — if eligible.
+                    </li>
+                    <li><strong>Cancellation must be made at least 72 hours before the scheduled departure</strong> to
+                        be
+                        eligible for a refund.</li>
+                    <li>The refund will be processed only if the cancellation is done via <strong> RiyaTravel website or
+                            RiyaTravel mobile application.</strong></li>
+                </ol>
+            </li>
+
+            <li style="margin-top: 20px;" class="subheadings"><strong style="margin-bottom:-12px; font-size: 20px;">
+                    What Else Do You Need to Know?
+                </strong>
+
+                <div>
+                    <p style="margin-bottom:-5px; "><strong>General Conditions</strong></p>
+                    <ul style="list-style-type: disc;">
+                        <li>The <b>CFAR fee</b> is non-refundable.</li>
+                        <li><b>Add-ons</b> such as seats, meals, baggage, travel insurance, and other non-airline
+                            products are
+                            not
+                            covered; the RiyaTravel/Airline refund policy applies to these.</li>
+                        <li>The CFAR benefit <b>does not apply to date changes</b>: only cancellations. It is not
+                            applicable
+                            on
+                            rescheduled flights (by Airline or by Customer).</li>
+                    </ul>
+                </div>
+                <div>
+
+                    <p style="margin-bottom:-5px"><strong>Flight Types &amp; Booking Conditions</strong></p>
+                    <ul style="list-style-type: disc;">
+                        <li>The benefit is available <b>only</b> on selected <b>one-way and return flights</b> booked on
+                            RiyaTravel.com or the
+                            RiyaTravel mobile app.</li>
+                        <li>For return trips, CFAR can only be purchased if <b>both legs</b> are eligible.</li>
+                    </ul>
+                    <div>
+
+                        <p style="margin-bottom:10px"><strong>Types of Cancellations Covered</strong></p>
+                        <p class="tick"><strong>Full Cancellation:</strong> Refund applies when all flights in an itinerary are
+                        cancelled.</p>
+                        <p class="tick"><strong>Partial Cancellation:</strong> If CFAR was purchased for multiple passengers, a refund
+                        can be claimed per passenger if only certain passengers are cancelled.</p>
+                        <p class="tick"><strong>Round-trip, Partial Leg Cancellation:</strong> If the round-trip CFAR product is
+                        purchased:
+                        <ul style="list-style-type: disc;">
+                            <li>You can use the benefit on the <i>first leg</i> or round-trip cancellation before the
+                                departure of the onward journey.</li>
+                            <li>The benefit <i>cannot be claimed after the onward journey has been taken.</i></li>
+                        </ul></p>
+
+                        <p><strong>Combination with Other Offers</strong></p>
+                        <ul style="list-style-type: disc;">
+                            <li style="margin-top: -10px;">
+                                <p>CFAR <strong>cannot be combined</strong> with any other discounts, offers, or product
+                                    benefits
+                                    available on
+                                    RiyaTravel.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </li>
+
+            <li style="margin-top: 20px;" class="subheadings"><strong style="font-size: 20px;">
+                    Exclusions (What is not Covered)
+                </strong>
+
+                <p style="font-size: 16px;" class="cross">CFAR benefits do not apply in the following situations:</p>
+                <p class="cross"> Flight cancellations made by the <b>airline</b>, <b>DGCA</b>, or <b>government
+                    authorities</b></p>
+                 <p class="cross">Cancellations due to <b>government bans</b> on a destination or carrier</p>
+                <p class="cross">Acts of <b>war</b> or similar hostile conditions</p>
+                <p class="cross"> Cancellation due to the <b>insolvency/bankruptcy</b> of the airline or aggregator</p>
+                <p class="cross"> Claims resulting from <b>fraud or criminal activity</b></p>
+                <p class="cross"> Claims caused by <b>radiation from nuclear fuel, waste, or plants</b></p>
+            </li>
+
+
+
+            <p style="margin-top: 24px; margin-bottom: 24px;"><b style="font-size: 20px;">Summary at a Glance</b></p>
+
+            <table  style="text-align: center;" border="1" cellpadding="8" cellspacing="0" width=100% >
+                <thead >
+                    <tr>
+                        <th>Condition</th>
+                        <th>Refundable?</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Airfare</td>
+                        <td><span class="tick">Yes</span></td>
+                        <td>If cancellation eligible</td>
+                    </tr>
+                    <tr>
+                        <td>Convenience Fee</td>
+                        <td><span class="cross">No</span></td>
+                        <td>Always non-refundable</td>
+                    </tr>
+                    <tr>
+                        <td>CFAR Fee</td>
+                        <td><span class="cross">No</span></td>
+                        <td>Always non-refundable</td>
+                    </tr>
+                    <tr>
+                        <td>Add-Ons (Seats, Meals, etc.)</td>
+                        <td><span class="cross">No</span></td>
+                        <td>Not covered</td>
+                    </tr>
+                    <tr>
+                        <td>Airline/Govt-initiated cancellations</td>
+                        <td><span class="cross">No</span></td>
+                        <td>Excluded</td>
+                    </tr>
+                </tbody>
+            </table>
+        </ol>
+
+    </div>
+    <div class="footer" style="">
+        <img src="https://neoinsurance-backend-uploads-stage.s3.ap-south-1.amazonaws.com/neo_documents/logo/user_jRinwMntGL/Rectangle+4.png"
+            alt="plane">
+    </div>
+</body>
+
+</html>
